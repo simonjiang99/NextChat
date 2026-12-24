@@ -280,7 +280,7 @@ export const AI302 = {
 
 export const DEFAULT_INPUT_TEMPLATE = `{{input}}`; // input / time / model / lang
 // export const DEFAULT_SYSTEM_TEMPLATE = `
-// You are ChatGPT, a large language model trained by {{ServiceProvider}}.
+// You are a helpful AI assistant powered by a large language model from {{ServiceProvider}}.
 // Knowledge cutoff: {{cutoff}}
 // Current model: {{model}}
 // Current time: {{time}}
@@ -288,7 +288,7 @@ export const DEFAULT_INPUT_TEMPLATE = `{{input}}`; // input / time / model / lan
 // Latex block: $$e=mc^2$$
 // `;
 export const DEFAULT_SYSTEM_TEMPLATE = `
-You are ChatGPT, a large language model trained by {{ServiceProvider}}.
+You are a helpful AI assistant powered by a large language model from {{ServiceProvider}}.
 Knowledge cutoff: {{cutoff}}
 Current model: {{model}}
 Current time: {{time}}
@@ -493,6 +493,7 @@ export const VISION_MODEL_REGEXES = [
   /o3/,
   /o4-mini/,
   /grok-4/i,
+  /gpt-5/
 ];
 
 export const EXCLUDE_VISION_MODEL_REGEXES = [/claude-3-5-haiku-20241022/];
@@ -517,6 +518,11 @@ const openaiModels = [
   "gpt-4.1-nano-2025-04-14",
   "gpt-4.5-preview",
   "gpt-4.5-preview-2025-02-27",
+  "gpt-5-chat",
+  "gpt-5-mini",
+  "gpt-5-nano",
+  "gpt-5",
+  "gpt-5-chat-2025-01-01-preview",
   "gpt-4o",
   "gpt-4o-2024-05-13",
   "gpt-4o-2024-08-06",
@@ -667,6 +673,11 @@ const xAIModes = [
   "grok-3-beta",
   "grok-3",
   "grok-3-latest",
+  "grok-4",
+  "grok-4-0709",
+  "grok-4-fast-non-reasoning",
+  "grok-4-fast-reasoning",
+  "grok-code-fast-1",
 ];
 
 const chatglmModels = [
